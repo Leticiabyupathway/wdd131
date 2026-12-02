@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira dicas de viagem para Maceió e organize seu roteiro turístico personalizado.">
+    <meta name="author" content="Leticia Silva">
+    <title>Dicas de Viagem | Descubra Maceió</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../estilos/maceio.css">
+    <script src="../scripts/maceio.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Descubra Maceió</h1>
+        <p>Conheça o paraíso das águas!</p>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="praias.html">Praias</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="dicas.html" aria-current="page">Dicas de Viagem</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="introducao">
+            <h2>Planeje sua viagem para Maceió</h2>
+
+            <p>
+                Prepare-se para conhecer o paraíso das águas!
+                Confira nossas dicas para aproveitar sua viagem
+                com tranquilidade e organização.
+            </p>
+        </section>
+
+        <section class="praias-destaque">
+            <h2>Dicas essenciais para sua viagem</h2>
+
+            <div class="cartoes-praias">
+
+                <article class="cartao-praia">
+                    <h3>☀️ Melhor época</h3>
+                    <p>
+                        Os meses de setembro a março costumam apresentar
+                        menos chuvas. Confira a previsão do tempo
+                        antes de viajar.
+                    </p>
+                </article>
+
+                <article class="cartao-praia">
+                    <h3>🧳 O que levar</h3>
+                    <p>
+                        Leve roupas leves, protetor solar, chapéu,
+                        óculos de sol e uma garrafa de água.
+                    </p>
+                </article>
+
+                <article class="cartao-praia">
+                    <h3>🏨 Hospedagem</h3>
+                    <p>
+                        Ponta Verde, Pajuçara e Jatiúca são regiões
+                        com diversas opções de hotéis, restaurantes
+                        e atrações turísticas.
+                    </p>
+                </article>
+
+                <article class="cartao-praia">
+                    <h3>🌊 Tábua de marés</h3>
+                    <p>
+                        Consulte os horários da maré baixa para
+                        planejar seus passeios às piscinas naturais.
+                    </p>
+                </article>
+
+                <article class="cartao-praia">
+                    <h3>🍽️ Gastronomia</h3>
+                    <p>
+                        Experimente pratos típicos da região,
+                        como tapioca, sururu e peixes preparados
+                        com ingredientes locais.
+                    </p>
+                </article>
+
+                <article class="cartao-praia">
+                    <h3>🌴 Preserve a natureza</h3>
+                    <p>
+                        Não deixe lixo nas praias, respeite a vida
+                        marinha e siga as orientações dos guias locais.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="planejamento">
+            <h2>Monte seu roteiro de viagem</h2>
+
+            <p>
+                Preencha o formulário abaixo para criar
+                seu planejamento personalizado.
+            </p>
+
+            <form id="form-viagem">
+
+                <label for="nome">Seu primeiro nome:</label>
+                <input type="text" id="nome" name="nome"
+                    maxlength="50" required>
+
+                <label for="dias">Quantos dias pretende ficar?</label>
+                <input type="number" id="dias" name="dias"
+                    min="1" max="30" required>
+
+                <label for="praia">Qual praia deseja conhecer?</label>
+                <select id="praia" name="praia" required>
+                    <option value="">Selecione uma praia</option>
+                    <option value="ponta-verde">Ponta Verde</option>
+                    <option value="pajucara">Pajuçara</option>
+                    <option value="jatiuca">Jatiúca</option>
+                </select>
+
+                <label for="interesse">Qual seu principal interesse?</label>
+                <select id="interesse" name="interesse" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="natureza">Natureza e praias</option>
+                    <option value="cultura">Cultura e artesanato</option>
+                    <option value="gastronomia">Gastronomia</option>
+                    <option value="descanso">Descanso e lazer</option>
+                </select>
+
+                <button type="submit">Criar meu roteiro</button>
+
+            </form>
+
+            <p>
+                Seu planejamento será armazenado apenas
+                neste navegador.
+            </p>
+
+            <div id="resultado" aria-live="polite"></div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Descubra Maceió</p>
+        <p>Desenvolvido por Leticia Silva | WDD 131</p>
+        <p>Projeto acadêmico de guia turístico.</p>
+        <p><a href="referencias.html">Referências das imagens</a></p>
+    </footer>
+</body>
+</html>
